@@ -1,4 +1,4 @@
-users
+## users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,7 @@ users
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-songs
+## songs
 
 | column name | data type |                        details |
 |-------------|-----------|--------------------------------|
@@ -21,7 +21,7 @@ songs
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-albums
+## albums
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -32,7 +32,7 @@ albums
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-artists
+## artists
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -42,7 +42,7 @@ artists
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-adds
+## adds
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -52,7 +52,7 @@ adds
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-playlists
+## playlists
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -62,7 +62,7 @@ playlists
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-follows
+## follows
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -72,7 +72,7 @@ follows
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-friendlinks
+## friendlinks
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
