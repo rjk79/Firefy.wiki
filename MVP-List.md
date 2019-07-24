@@ -23,5 +23,5 @@ Firefy, a Spotify clone, is a music streaming application that allows users to l
 ### 7. Production README (08/09/2019, 0.5 days)
 
 ## Bonus:
-  * Radio (shuffle play)
-  * Explore Page
+###   1. Radio (shuffle play)
+###   2. Explore Page
