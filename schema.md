@@ -17,7 +17,7 @@
 | id          |  integer  | not null, primary key          |
 | title       |   string  | not null                       |
 | album_id    |  integer  | not null, indexed, foreign key |
-| url?        | string    | not null                       |
+| url         | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -28,7 +28,7 @@
 | id          |  integer  | not null, primary key          |
 | name        |   string  | not null                       |
 | artist_id   |  integer  | not null, indexed, foreign key |
-| url?        | string    | not null                       |
+| url         | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -38,11 +38,11 @@
 |-------------|-----------|-----------------------|
 | id          |  integer  | not null, primary key |
 | name        |   string  | not null              |
-| url?        | string    | not null              |
+| url         | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## adds
+## playlistings
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -68,16 +68,16 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
-| name        | string    | not null                       |
+| playlist_id | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## friendlinks
+## friendships
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| requestor_id | integer   | not null, indexed, foreign key |
-| responder_id | integer   | not null, indexed, foreign key |
+| user1_id     | integer   | not null, indexed, foreign key |
+| user2_id     | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
