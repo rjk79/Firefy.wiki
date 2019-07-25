@@ -42,16 +42,6 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## playlistings
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| song_id     | integer   | not null, indexed, foreign key |
-| playlist_id | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
 ## playlists
 
 | column name | data type | details                        |
@@ -59,6 +49,16 @@
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | name        | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## playlistings
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| song_id     | integer   | not null, indexed, foreign key |
+| playlist_id | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
