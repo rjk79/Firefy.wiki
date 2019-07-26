@@ -30,3 +30,7 @@ The following routes, defined in App, will render components between NavBar and 
     * ArtistsComponent
 * /friends
   * FriendsComponent
+* /friends/:friendId
+  * FriendComponent
+    * SongsComponent
+
