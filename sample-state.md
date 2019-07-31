@@ -5,20 +5,20 @@
             1: {
                 id: 1,
                 username: "Jim",
-                friends: [2, 3],
-                follows: [2]
+                friend_ids: [2, 3],
+                followed_album_ids: [2]
             },
             2: {
                 id: 2,
                 username: "Anne",
-                friends: [1]
-                follows: [1]
+                friend_ids: [1]
+                followed_album_ids: [1]
             },
             3: {
                 id: 3,
                 username: "Peter",
-                friends: [1],
-                follows: []
+                friend_ids: [1],
+                followed_album_ids: []
             }
         },
         songs: {
@@ -46,19 +46,19 @@
                 id: 1,
                 name: "1989",
                 image_url: "https://asdfoi.com"
-                added_songs: [1, 2]
+                songs_ids: [1, 2]
             },
             2: {
                 id: 2,
                 name: "Want To",
                 image_url: "https://asdfoi.com"
-                added_songs: [2]
+                songs_ids: [2]
             },
             3: {
                 id: 3,
                 name: "We Rise",
                 image_url: "https://asdfoi.com"
-                added_songs: []
+                songs_ids: []
             }
         },
         artists: {
