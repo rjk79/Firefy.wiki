@@ -62,14 +62,17 @@
             1: {
                 id: 1,
                 name: "Taylor Swift",
+                album_ids: [1]
             },
             2: {
                 id: 2,
                 name: "Dua Lipa",
+                album_ids: [2]
             },
             3: {
                 id: 3,
                 name: "San Holo",
+                album_ids: [3]
             }
         },
         playlists: {
@@ -77,11 +80,13 @@
                 id: 1,
                 user_id: 1,
                 name: "Summer Feels"
+                song_ids: [1, 2, 3]
             },
             2: {
                 id: 2,
                 user_id: 2,
-                name: "Drifting"
+                name: "Drifting",
+                song_ids: [1, 2]
             }
         }
     },
