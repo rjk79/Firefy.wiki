@@ -46,19 +46,19 @@
                 id: 1,
                 name: "1989",
                 artist_id: 1,
-                songs_ids: [1]
+                song_ids: [1]
             },
             2: {
                 id: 2,
                 name: "Want To",
                 artist_id: 2,
-                songs_ids: [2]
+                song_ids: [2]
             },
             3: {
                 id: 3,
                 name: "We Rise",
                 artist_id: 3,
-                songs_ids: [3]
+                song_ids: [3]
             }
         },
         artists: {
