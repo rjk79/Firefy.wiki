@@ -45,19 +45,16 @@
             1: {
                 id: 1,
                 name: "1989",
-                image_url: "https://asdfoi.com"
                 songs_ids: [1, 2]
             },
             2: {
                 id: 2,
                 name: "Want To",
-                image_url: "https://asdfoi.com"
                 songs_ids: [2]
             },
             3: {
                 id: 3,
                 name: "We Rise",
-                image_url: "https://asdfoi.com"
                 songs_ids: []
             }
         },
@@ -65,17 +62,14 @@
             1: {
                 id: 1,
                 name: "Taylor Swift",
-                image_url: "https://asdflk.com"
             },
             2: {
                 id: 2,
                 name: "Dua Lipa",
-                image_url: "https://asdflk.com"
             },
             3: {
                 id: 3,
                 name: "San Holo",
-                image_url: "https://asdflk.com"
             }
         },
         playlists: {
