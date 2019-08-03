@@ -6,19 +6,22 @@
                 id: 1,
                 username: "Jim",
                 friend_ids: [2, 3],
-                followed_album_ids: [2]
+                followed_album_ids: [2],
+                playlist_ids: [1]
             },
             2: {
                 id: 2,
                 username: "Anne",
                 friend_ids: [1]
-                followed_album_ids: [1]
+                followed_album_ids: [1],
+                playlist_ids: [2]
             },
             3: {
                 id: 3,
                 username: "Peter",
                 friend_ids: [1],
-                followed_album_ids: []
+                followed_album_ids: [],
+                playlist_ids: []
             }
         },
         songs: {
