@@ -28,20 +28,17 @@
             1: {
                 id: 1,
                 title: "Style",
-                album_id: 1,
-                path: "https://lasdf.com"
+                album_id: 1
             },
             2: {
                 id: 2,
                 title: "Want To",
-                album_id: 2,
-                path: "https://assfd.com"
+                album_id: 2
             },
             3: {
                 id: 3,
                 title: "We Rise",
-                album_id: 3,
-                path: "https://oisfd.com"
+                album_id: 3
             }
         },
         albums: {
